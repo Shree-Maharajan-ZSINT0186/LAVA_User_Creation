@@ -1,0 +1,24 @@
+{
+  "instances": {
+    "TEST": {
+      "base_url": "https://engine.test.lava.landadmin.com",
+      "admin_username": "Maria",
+      "admin_password": "Maria@23",
+      "excel_path": "LAC-demo aliases.xlsx"
+    }
+  },
+
+  "endpoints": {
+    "login": "/api/lava-master/login",
+    "tenants": "/api/lava-master/tenants",
+    "createInternalUserEndpoint": "/api/internal-user/internal-user/create",
+    "competency": "/api/internal-user/competency",
+    "roles": "/api/internal-user/role",
+    "logout": "/api/lava-master/logout",
+    "internal-user":"/api/internal-user/v2/tenant/internal-user"
+
+  },
+
+  "restricted_tenants":["Test Default Temp","Test Default Multi-Register Temp" ]
+
+}
